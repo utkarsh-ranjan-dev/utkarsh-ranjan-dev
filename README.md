@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.jpg" alt="Backend Developer Banner" width="100%" />
+  <img src="./assets/github_banner.jpg" alt="Utkarsh Ranjan GitHub Banner" width="100%" />
   <br/>
   <h1>Hi there! 👋 I'm Utkarsh Ranjan</h1>
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7aa2f7&center=true&vCenter=true&width=435&lines=Backend+Developer;Node.js+Specialist;Analytical+Problem+Solver" alt="Typing SVG" /></a>
