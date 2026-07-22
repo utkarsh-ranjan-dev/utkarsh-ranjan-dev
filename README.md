@@ -82,10 +82,7 @@ I am a Backend Developer who thrives on turning complex problems into elegant, s
 ---
 
 <p align="center">
-  <!-- Spotify Now Playing Widget -->
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=31olunduqsn5jfxntf64lzgrb2w4&redirect=true">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31olunduqsn5jfxntf64lzgrb2w4&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true&profanity=true&hide_remaster=false&bar_color=22ce1c" alt="spotify-github-profile" />
-  </a>
+  
 </p>
 
 #   u t k a r s h - r a n j a n - d e v
