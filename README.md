@@ -82,6 +82,29 @@ session management, and user account operations.
 
 ---
 
+### [DocsMind — AI-Powered Document Intelligence Platform](https://github.com/utkarsh-ranjan-dev/DocsMind)
+
+An AI-powered document intelligence platform built using 
+Retrieval-Augmented Generation (RAG), enabling users to interact 
+with their documents through context-aware conversations.
+
+**Engineering highlights:**
+
+- Designed an end-to-end RAG pipeline using LangChain and Google Gemini.
+- Implemented semantic document retrieval using MongoDB Atlas Vector Search.
+- Integrated 3072-dimensional vector embeddings for contextual information retrieval.
+- Developed document ingestion and text extraction pipelines for PDF, DOCX, and TXT files.
+- Implemented source citations and extracted-text previews for transparent AI-generated responses.
+- Built REST APIs for document management, semantic queries, and storage analytics.
+- Developed a responsive frontend using React and Tailwind CSS.
+
+**Tech Stack:** Node.js, Express.js, React, MongoDB Atlas, Vector Search, LangChain, Google Gemini, Tailwind CSS
+
+[View Repository](https://github.com/utkarsh-ranjan-dev/DocsMind) | [Live Demo](https://docs-mind-dusky.vercel.app)
+
+---
+
+
 ## Technical Skills
 
 ### Programming Languages
@@ -101,6 +124,15 @@ session management, and user account operations.
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+
+### AI & Generative AI
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-7AA2F7?style=for-the-badge)
+![Vector Search](https://img.shields.io/badge/Vector_Search-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+
 ### Development Tools & Deployment
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -116,6 +148,7 @@ session management, and user account operations.
 
 ---
 
+
 ## Core Engineering Knowledge
 
 | Domain | Concepts |
@@ -126,6 +159,13 @@ session management, and user account operations.
 | Real-Time Systems | WebSockets, Event-Driven Communication, Socket.IO |
 | Database Engineering | Data Modeling, SQL, MongoDB, Indexing |
 | Software Development | Version Control, CI Workflows, Debugging, Modular Design |
+| AI Engineering | RAG, LLM Integration, Vector Embeddings, Semantic Search, Context Retrieval |
+| Document Processing | File Ingestion, Text Extraction, Document Indexing, Source Citations |
+
+---
+
+## GitHub Activity
+
 
 ---
 
